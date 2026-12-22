@@ -1,5 +1,5 @@
 context:
-  version: "1.0.8"
+  version: "1.0.9"
   python_min: "3.12"
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/mvlogics/mvlogics-${{ version }}.tar.gz
-  sha256: 4b7ddf9dbda4674bb90970db635014ec3f54d5f666ce746fb9dff07179302d88
+  sha256: d355e0aad458fd11775aa839a694e5a46c57323928335f398f71b2773b9d9c37
 
 build:
   script:
